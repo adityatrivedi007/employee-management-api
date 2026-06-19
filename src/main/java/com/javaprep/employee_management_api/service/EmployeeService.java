@@ -61,7 +61,7 @@ public class EmployeeService {
 
     private Employee findEmployeeOrThrow(Long id) {
         return employeeRepository.findById(id)
-                .orElseThrow(() -> new EmployeeNotFoundException("No Employee found with id: " + id));
+                .orElseThrow(() -> new EmployeeNotFoundException("No Employee found with id : " + id));
     }
 
     private EmployeeResponse mapToResponse(Employee employee) {
